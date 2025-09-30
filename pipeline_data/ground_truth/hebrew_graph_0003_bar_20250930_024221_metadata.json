@@ -1,0 +1,10 @@
+{
+  "title": "מכירות חודשיות",
+  "chart_type": "bar",
+  "x_label": "קטגוריה",
+  "y_label": "ערך",
+  "category": "months",
+  "total_items": 4,
+  "total_value": 335,
+  "font_size": 14
+}

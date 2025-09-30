@@ -1,0 +1,23 @@
+# OCR Libraries
+easyocr==1.7.0
+paddleocr==2.7.3
+pytesseract==0.3.10
+
+# Image Processing
+opencv-python==4.8.1.78
+opencv-contrib-python==4.8.1.78
+Pillow==10.0.1
+scikit-image==0.21.0
+
+# Data Processing
+numpy==1.24.3
+pandas==2.0.3
+scipy==1.11.2
+
+# Graph Processing
+matplotlib==3.7.2
+plotly==5.15.0
+
+# Utilities
+tqdm==4.66.1
+click==8.1.7

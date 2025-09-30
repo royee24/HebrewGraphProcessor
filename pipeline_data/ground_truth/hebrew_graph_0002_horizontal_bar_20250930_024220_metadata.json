@@ -1,0 +1,10 @@
+{
+  "title": "מכירות לפי עיר",
+  "chart_type": "horizontal_bar",
+  "x_label": "קטגוריה",
+  "y_label": "אוכלוסיה",
+  "category": "cities",
+  "total_items": 5,
+  "total_value": 492,
+  "font_size": 14
+}

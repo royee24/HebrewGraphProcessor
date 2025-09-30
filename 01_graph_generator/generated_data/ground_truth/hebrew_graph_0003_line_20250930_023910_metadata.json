@@ -1,0 +1,10 @@
+{
+  "title": "מכירות מוצרים",
+  "chart_type": "line",
+  "x_label": "קטגוריה",
+  "y_label": "מכירות",
+  "category": "products",
+  "total_items": 4,
+  "total_value": 534,
+  "font_size": 14
+}

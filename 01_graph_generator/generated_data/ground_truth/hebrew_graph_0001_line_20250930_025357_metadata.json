@@ -1,0 +1,10 @@
+{
+  "title": "מלאי מוצרים",
+  "chart_type": "line",
+  "x_label": "קטגוריה",
+  "y_label": "פופולריות",
+  "category": "products",
+  "total_items": 8,
+  "total_value": 701,
+  "font_size": 14
+}

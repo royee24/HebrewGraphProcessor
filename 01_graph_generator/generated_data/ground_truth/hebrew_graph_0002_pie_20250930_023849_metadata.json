@@ -1,0 +1,10 @@
+{
+  "title": "מכירות מוצרים",
+  "chart_type": "pie",
+  "x_label": "קטגוריה",
+  "y_label": "פופולריות",
+  "category": "products",
+  "total_items": 4,
+  "total_value": 150,
+  "font_size": 14
+}

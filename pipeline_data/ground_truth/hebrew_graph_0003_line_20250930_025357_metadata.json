@@ -1,0 +1,10 @@
+{
+  "title": "מלאי מוצרים",
+  "chart_type": "line",
+  "x_label": "קטגוריה",
+  "y_label": "מכירות",
+  "category": "products",
+  "total_items": 7,
+  "total_value": 746,
+  "font_size": 14
+}

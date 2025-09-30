@@ -1,0 +1,10 @@
+{
+  "title": "תקציב מחלקתי",
+  "chart_type": "pie",
+  "x_label": "קטגוריה",
+  "y_label": "משאבים",
+  "category": "departments",
+  "total_items": 8,
+  "total_value": 217,
+  "font_size": 14
+}

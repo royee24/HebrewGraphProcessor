@@ -1,0 +1,10 @@
+{
+  "title": "פופולריות מוצרים",
+  "chart_type": "horizontal_bar",
+  "x_label": "קטגוריה",
+  "y_label": "מכירות",
+  "category": "products",
+  "total_items": 5,
+  "total_value": 752,
+  "font_size": 14
+}

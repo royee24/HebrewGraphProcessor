@@ -1,0 +1,10 @@
+{
+  "title": "התפלגות קטגוריות",
+  "chart_type": "horizontal_bar",
+  "x_label": "קטגוריה",
+  "y_label": "תקציב",
+  "category": "categories",
+  "total_items": 6,
+  "total_value": 768,
+  "font_size": 24
+}

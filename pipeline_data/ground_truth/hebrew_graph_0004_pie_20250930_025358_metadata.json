@@ -1,0 +1,10 @@
+{
+  "title": "התפלגות קטגוריות",
+  "chart_type": "pie",
+  "x_label": "קטגוריה",
+  "y_label": "השקעה",
+  "category": "categories",
+  "total_items": 8,
+  "total_value": 224,
+  "font_size": 14
+}

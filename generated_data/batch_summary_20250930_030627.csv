@@ -1,0 +1,2 @@
+﻿chart_id,chart_type,image_path,csv_path,json_path,title,item_count
+1,horizontal_bar,generated_data\images\hebrew_graph_0001_horizontal_bar_20250930_030627.png,generated_data\ground_truth\hebrew_graph_0001_horizontal_bar_20250930_030627.csv,generated_data\ground_truth\hebrew_graph_0001_horizontal_bar_20250930_030627_metadata.json,התפלגות קטגוריות,6

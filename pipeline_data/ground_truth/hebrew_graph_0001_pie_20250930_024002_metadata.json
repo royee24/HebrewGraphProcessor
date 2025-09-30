@@ -1,0 +1,10 @@
+{
+  "title": "פיצול תקציבי",
+  "chart_type": "pie",
+  "x_label": "קטגוריה",
+  "y_label": "תקציב",
+  "category": "categories",
+  "total_items": 8,
+  "total_value": 222,
+  "font_size": 14
+}

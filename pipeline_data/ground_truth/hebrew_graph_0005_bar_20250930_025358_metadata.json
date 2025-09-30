@@ -1,0 +1,10 @@
+{
+  "title": "השקעות לפי תחום",
+  "chart_type": "bar",
+  "x_label": "קטגוריה",
+  "y_label": "ערך",
+  "category": "categories",
+  "total_items": 4,
+  "total_value": 396,
+  "font_size": 14
+}
